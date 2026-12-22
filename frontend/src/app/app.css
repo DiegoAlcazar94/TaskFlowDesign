@@ -1,0 +1,7 @@
+.TaskFlow{
+    display: flex;
+    flex-direction: row;
+}
+.SideBar{
+    background-color: #215377;
+}
