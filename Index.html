@@ -44,16 +44,30 @@
             </a>
         <div class="index">
             <div class="hero">
-                <p><h1>¡Hola, equipo!</h1></p>
+                <p><h1>👋 ¡Hola,equipo!</h1></p>
                 <p><h2>Gestiona tus tareas de forma fácil y visual</h2></p>
             </div>
             <div class="newTask">
                 <h2>Añadir nueva tarea</h2>
+                <input type="text" class="input-form-text" placeholder="Escribe una nueva tarea...">
+                <input type="date" class="input-form-text" placeholder="Sin fecha">
+                <select class="input-form-submit" value="Sin categoría">
+                    <option value="Sin categoría">Sin categoría</option>
+                    <option value="Trabajo">Trabajo</option>
+                    <option value="Personal">Personal</option>
+                </select>
+                <input type="submit" class="input-form-submit" value=" + Añadir">
             </div>
             <div class="Tasks">
-                <div class="TodoList"></div>
-                <div class="InProgress"></div>
-                <div class="Completed"></div>
+                <div class="TodoList">
+                    <h2>Por hacer</h2>
+                </div>
+                <div class="InProgress">
+                    <h2>En progreso</h2>
+                </div>
+                <div class="Completed">
+                    <h2>Completadas</h2>
+                </div>
             </div>
         </div>
     </div>    
