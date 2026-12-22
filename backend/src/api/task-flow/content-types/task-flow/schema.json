@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "task_flows",
+  "info": {
+    "singularName": "task-flow",
+    "pluralName": "task-flows",
+    "displayName": "TaskFlow"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Tarea": {
+      "type": "string"
+    }
+  }
+}
